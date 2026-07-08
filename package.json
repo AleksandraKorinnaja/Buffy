@@ -1,0 +1,11 @@
+{
+  "name": "buffy-visual-designer-project",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Buffy Pixel Strength App packaged with Capacitor",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open:android": "npx cap open android"
+  }
+}

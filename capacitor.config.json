@@ -1,0 +1,6 @@
+{
+  "appId": "com.buffy.visualdesigner",
+  "appName": "Buffy Pixel Strength App",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
